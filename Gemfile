@@ -47,7 +47,7 @@ gem "dartsass-rails"
 
 gem 'bcrypt'
 
-gem 'rails-i18n', '~> 8.0'
+gem 'rails-i18n', '~> 8.1'
 
 gem 'draper'
 
